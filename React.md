@@ -1,5 +1,5 @@
 
-## 새로고침해도 지갑 연결이 끊어지지 않도록 하는 방법
+## [📌](https://emojipedia.org/pushpin/) 새로고침해도 지갑 연결이 끊어지지 않도록 하는 방법
 
 > redux-persist를 연결한다.
 
@@ -67,7 +67,9 @@ react의 상태 관리 라이브러리 redux에 redux-persist를 연결하여, �
   import storageSession from 'redux-persist/lib/storage/session // sessionstorage에 저장하고 싶은 경우
   ```
 
-## NFT 데이터 받는 방법
+
+
+## [📌](https://emojipedia.org/pushpin/) NFT 데이터 받는 방법
 
 nft 데이터 정보를 받으면 URI가 다음과 같이 수신된다.
 
